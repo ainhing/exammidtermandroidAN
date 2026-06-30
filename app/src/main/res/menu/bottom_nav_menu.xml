@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Q3-Q6: Store with lazy loading, search, filter -->
+    <item
+        android:id="@+id/navigation_store"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="Cửa hàng" />
+    <!-- Q7: Cart & Checkout -->
+    <item
+        android:id="@+id/navigation_cart"
+        android:icon="@android:drawable/ic_menu_save"
+        android:title="Giỏ hàng" />
+</menu>

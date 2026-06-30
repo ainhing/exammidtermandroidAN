@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Màu nền Gradient hiện đại -->
+    <color name="login_bg_start">#3B82F6</color>   <!-- Blue 500 -->
+    <color name="login_bg_end">#1D4ED8</color>    <!-- Blue 700 -->
+
+    <!-- Màu chủ đạo -->
+    <color name="colorPrimary">#2563EB</color>    <!-- Blue 600 -->
+    <color name="colorPrimaryDark">#1E40AF</color> <!-- Blue 800 -->
+    <color name="colorAccent">#F59E0B</color>     <!-- Amber 500 cho giá/ngôi sao -->
+
+    <!-- Màu giao diện người dùng -->
+    <color name="backgroundLight">#F8FAFC</color> <!-- Slate 50 nền app -->
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="textPrimary">#0F172A</color>     <!-- Slate 900 -->
+    <color name="textSecondary">#64748B</color>   <!-- Slate 500 -->
+    <color name="divider">#E2E8F0</color>         <!-- Slate 200 -->
+    <color name="buttonColor">#2563EB</color>
+</resources>

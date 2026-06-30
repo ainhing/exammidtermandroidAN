@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">Ái Nhi Shop</string>
+
+    <!-- Login & Register -->
+    <string name="welcome_back">Chào mừng bạn quay trở lại</string>
+    <string name="login_subtitle">Đăng nhập để tiếp tục mua sắm</string>
+    <string name="username">Tên đăng nhập</string>
+    <string name="password">Mật khẩu</string>
+    <string name="login">Đăng nhập</string>
+    <string name="register">Đăng ký</string>
+    <string name="full_name">Họ và tên</string>
+    <string name="email">Email</string>
+    <string name="phone">Số điện thoại</string>
+    <string name="address">Địa chỉ</string>
+    <string name="confirm_password">Xác nhận mật khẩu</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="no_account">Chưa có tài khoản? Đăng ký ngay</string>
+    <string name="has_account">Đã có tài khoản? Đăng nhập</string>
+    <string name="register_title">Tạo tài khoản mới</string>
+    <string name="register_subtitle">Tham gia cùng Ái Nhi Shop ngay hôm nay</string>
+    <string name="app_logo_desc">Logo ứng dụng</string>
+    <string name="close">Đóng</string>
+
+    <!-- Main Activity -->
+    <string name="welcome_guest">Chào, Khách</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="search_hint">Tìm kiếm sản phẩm...</string>
+
+    <!-- Admin Activity -->
+    <string name="admin_panel">Bảng điều khiển Admin</string>
+    <string name="admin_label">Quản trị viên</string>
+    <string name="export_db">Xuất Cơ sở dữ liệu</string>
+    <string name="db_exported">Đã xuất database đến: %s</string>
+
+    <!-- Store / Product -->
+    <string name="min_price">Giá tối thiểu</string>
+    <string name="max_price">Giá tối đa</string>
+    <string name="filter">Lọc</string>
+    <string name="categories">Danh mục</string>
+    <string name="add_to_cart">Thêm vào giỏ</string>
+    <string name="product_price_format">%sđ</string>
+    <string name="product_image_desc">Hình ảnh sản phẩm</string>
+    <string name="product_name_placeholder">Tên sản phẩm...</string>
+
+    <!-- Cart -->
+    <string name="my_cart">Giỏ hàng của tôi</string>
+    <string name="checkout">Thanh toán</string>
+    <string name="empty_cart_title">Giỏ hàng trống!</string>
+    <string name="empty_cart_msg">Hãy quay lại cửa hàng để mua sắm nhé</string>
+    <string name="total_payment">Tổng tiền thanh toán:</string>
+    <string name="order_now">ĐẶT HÀNG NGAY</string>
+    <string name="zero_currency">0đ</string>
+    <string name="decrease_qty">Giảm số lượng</string>
+    <string name="increase_qty">Tăng số lượng</string>
+    <string name="remove_item">Xóa khỏi giỏ hàng</string>
+
+    <!-- Order -->
+    <string name="order_history">Lịch sử đơn hàng</string>
+    <string name="order_id_format">Đơn hàng: #%s</string>
+    <string name="order_status_paid">Đã Thanh Toán</string>
+    <string name="order_customer_format">Khách hàng: %s</string>
+    <string name="order_time_format">Thời gian: %s</string>
+    <string name="order_total_format">Tổng: %s</string>
+
+    <!-- Analysis & Reports -->
+    <string name="price_analysis">Phân tích giá</string>
+    <string name="potential_products">Sản phẩm tiềm năng</string>
+    <string name="avg_price_label">Trung bình: %s</string>
+    <string name="min_max_price">Thấp nhất: %1$s - Cao nhất: %2$s</string>
+    <string name="saved_amount">Tiết kiệm: %s</string>
+</resources>

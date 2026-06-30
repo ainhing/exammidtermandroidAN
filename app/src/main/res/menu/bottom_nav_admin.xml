@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Q8-Q10: Admin Report (Price Analysis, Potential Products, Paid Orders) -->
+    <item
+        android:id="@+id/navigation_admin_report"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Báo cáo" />
+    <!-- Q2-Q3: Sync data from Tiki.vn -->
+    <item
+        android:id="@+id/navigation_admin_sync"
+        android:icon="@android:drawable/ic_popup_sync"
+        android:title="Đồng bộ" />
+</menu>
